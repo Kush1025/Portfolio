@@ -175,19 +175,6 @@ window.experience = [
 /* =========================== Projects =================================== */
 window.projects = [
   {
-    title: 'AI-Powered IT Help Desk',
-    period: 'Jun 2026 – Present',
-    category: 'Enterprise AI',
-    featured: true,
-    image: '🛠️',
-    description: 'A custom ServiceNow application that eliminates manual IT incident triage by putting an LLM in front of every inbound ticket.',
-    highlights: [
-      'Integrated an LLM via outbound REST API to auto-categorize incidents, suggest resolutions, and assign priority levels — reducing triage time by ~70%.',
-      'Automated ticket routing across employees, agents, and managers with Flow Designer workflows and ACL-based access, backed by Business Rules for stage notifications.'
-    ],
-    technologies: ['ServiceNow', 'Flow Designer', 'Business Rules', 'ACLs', 'REST API', 'LLM']
-  },
-  {
     title: 'Engineering Drawing Analyzer',
     period: 'Nov 2026 – Dec 2026',
     category: 'Document AI',
@@ -199,6 +186,19 @@ window.projects = [
       'Engineered a revision diff engine (shape-fingerprint matching for vectors, aligned pixel diffs for scans, 3D mesh comparison) on a checkpointed async job queue with a correction audit trail; shipped a React pan-and-zoom viewer, Docker, and CI, tested on public FloorPlanCAD data.'
     ],
     technologies: ['Python', 'FastAPI', 'Tesseract', 'OpenCV', 'Gemini', 'PyMuPDF', 'React', 'Docker']
+  },
+  {
+    title: 'AI-Powered IT Help Desk',
+    period: 'Jun 2026 – Jul 2026',
+    category: 'Enterprise AI',
+    featured: true,
+    image: '🛠️',
+    description: 'A custom ServiceNow application that eliminates manual IT incident triage by putting an LLM in front of every inbound ticket.',
+    highlights: [
+      'Integrated an LLM via outbound REST API to auto-categorize incidents, suggest resolutions, and assign priority levels — reducing triage time by ~70%.',
+      'Automated ticket routing across employees, agents, and managers with Flow Designer workflows and ACL-based access, backed by Business Rules for stage notifications.'
+    ],
+    technologies: ['ServiceNow', 'Flow Designer', 'Business Rules', 'ACLs', 'REST API', 'LLM']
   },
   {
     title: 'AI-Powered Career Skill Navigator',
