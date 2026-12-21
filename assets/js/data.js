@@ -47,39 +47,39 @@ window.resume = {
 window.skillGroups = [
   {
     key: 'ai',
-    label: 'AI & Automation',
+    label: 'AI & LLM',
     icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2m0 14v2m9-9h-2M5 12H3m14.7-6.7l-1.4 1.4M7.7 16.3l-1.4 1.4m12.4 0l-1.4-1.4M7.7 7.7L6.3 6.3M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>',
-    items: ['Claude API', 'LLM Integration', 'AI Agents', 'RAG Pipelines', 'Prompt Engineering', 'Spring AI', 'ETL Pipelines']
+    items: ['LLM Integration', 'RAG Pipelines', 'AI Agents', 'Prompt Engineering', 'LangChain', 'LangGraph', 'Claude API', 'Spring AI', 'Claude Code']
+  },
+  {
+    key: 'vision',
+    label: 'Document AI & Computer Vision',
+    icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>',
+    items: ['Tesseract OCR', 'OpenCV', 'PyMuPDF', 'Document Extraction', 'Vision LLMs (Gemini, Claude)']
+  },
+  {
+    key: 'languages',
+    label: 'Languages & Frontend',
+    icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>',
+    items: ['Python', 'Java', 'JavaScript', 'TypeScript', 'SQL', 'ReactJS', 'Next.js', 'HTML5 / CSS3']
   },
   {
     key: 'backend',
-    label: 'Languages & Backend',
-    icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-14-4h.01M7 16h.01"/>',
-    items: ['Python', 'Java', 'JavaScript', 'TypeScript', 'Spring Boot', 'Spring Security', 'FastAPI', 'Node.js', 'REST APIs', 'JWT / RBAC', 'Microservices']
-  },
-  {
-    key: 'frontend',
-    label: 'Frontend',
-    icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>',
-    items: ['ReactJS', 'Next.js', 'Vue.js', 'HTML / CSS', 'Tailwind CSS']
-  },
-  {
-    key: 'data',
-    label: 'Data & Messaging',
+    label: 'Backend & Data',
     icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 1.66 3.58 3 8 3s8-1.34 8-3V7M4 7c0 1.66 3.58 3 8 3s8-1.34 8-3M4 7c0-1.66 3.58-3 8-3s8 1.34 8 3m0 5c0 1.66-3.58 3-8 3s-8-1.34-8-3"/>',
-    items: ['MongoDB', 'PostgreSQL', 'MySQL', 'DynamoDB', 'Redis', 'Apache Kafka']
+    items: ['Spring Boot', 'Hibernate', 'FastAPI', 'Node.js', 'REST APIs', 'GraphQL', 'PostgreSQL', 'MySQL', 'MongoDB', 'DynamoDB', 'Redis', 'Pinecone', 'ChromaDB']
   },
   {
     key: 'cloud',
-    label: 'Cloud, DevOps & Tooling',
+    label: 'Cloud, DevOps & Testing',
     icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h10a4 4 0 001-7.87A6 6 0 006.08 10 4 4 0 003 15z"/>',
-    items: ['AWS', 'Docker', 'Kubernetes', 'Terraform', 'GitLab CI/CD', 'Jenkins', 'Git', 'JUnit 5', 'Pytest', 'Postman', 'Jira']
+    items: ['AWS (Lambda, S3, RDS)', 'Apache Kafka', 'Docker', 'Kubernetes', 'Terraform', 'Jenkins', 'GitLab CI/CD', 'JUnit 5', 'Mockito', 'Pytest', 'TDD', 'Postman', 'Git']
   },
   {
     key: 'servicenow',
     label: 'ServiceNow Platform',
     icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>',
-    items: ['REST APIs', 'Business Rules', 'Client Scripts', 'UI Policies', 'ACLs', 'Flow Designer', 'Transform Maps', 'ITSM']
+    items: ['Flow Designer', 'Business Rules', 'Client Scripts', 'UI Policies', 'ACLs', 'Transform Maps', 'ATF', 'ITSM']
   }
 ];
 
@@ -186,6 +186,19 @@ window.projects = [
       'Automated ticket routing across employees, agents, and managers with Flow Designer workflows and ACL-based access, backed by Business Rules for stage notifications.'
     ],
     technologies: ['ServiceNow', 'Flow Designer', 'Business Rules', 'ACLs', 'REST API', 'LLM']
+  },
+  {
+    title: 'Engineering Drawing Analyzer',
+    period: 'Nov 2026 – Dec 2026',
+    category: 'Document AI',
+    featured: true,
+    image: '📐',
+    description: 'A hybrid document-AI pipeline that reads engineering drawings — vector PDFs, SVGs, and scans — and diffs them across revisions.',
+    highlights: [
+      'Built a hybrid pipeline extracting title blocks, hierarchical BOMs, and GD&amp;T/tolerance callouts from vector PDFs, SVGs, and scanned drawings via PyMuPDF and tiled OCR; a vision LLM (Gemini) reads only low-confidence high-DPI crops, with response caching and rate-limit-aware retries.',
+      'Engineered a revision diff engine (shape-fingerprint matching for vectors, aligned pixel diffs for scans, 3D mesh comparison) on a checkpointed async job queue with a correction audit trail; shipped a React pan-and-zoom viewer, Docker, and CI, tested on public FloorPlanCAD data.'
+    ],
+    technologies: ['Python', 'FastAPI', 'Tesseract', 'OpenCV', 'Gemini', 'PyMuPDF', 'React', 'Docker']
   },
   {
     title: 'AI-Powered Career Skill Navigator',
